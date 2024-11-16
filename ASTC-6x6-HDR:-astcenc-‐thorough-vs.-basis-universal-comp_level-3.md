@@ -1,6 +1,6 @@
 The LDR sRGB image was converted to linear light RGB, scaled to 100 nits (SDR monitor brightness), saved as .EXR and then compressed with the two compressors:
 
-astcenc:  
+ARM astcenc:  
 ![image](https://github.com/user-attachments/assets/5575a76c-6a30-4c46-b2d0-5de584993b3a)
 
 basisu:  
