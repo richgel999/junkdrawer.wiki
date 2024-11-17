@@ -1,4 +1,4 @@
-The LDR sRGB image was converted to linear light RGB, scaled to 100 nits (typical SDR monitor brightness is 80-100 nits), saved as .EXR and then compressed with the two compressors (latest ARM astenc vs. basisu ASTC HDR 6x6). The compressor's ASTC output was then unpacked to half float and then converted back to SDR sRGB (by dividing by 100 nits and applying the linear to sRGB transfer function) and saved to .PNG for easy viewing on the web.
+The LDR sRGB image was converted to linear light RGB, scaled to 100 nits (typical SDR monitor brightness is 80-100 nits), saved as .EXR and then compressed with the two compressors (latest ARM astcenc command line vs. basisu ASTC HDR 6x6). The compressor's ASTC output was then unpacked to half float and then converted back to SDR sRGB (by dividing by 100 nits and applying the linear to sRGB transfer function) and saved to .PNG for easy viewing on the web.
 
 ARM astcenc:  
 ![image](https://github.com/user-attachments/assets/5575a76c-6a30-4c46-b2d0-5de584993b3a)
