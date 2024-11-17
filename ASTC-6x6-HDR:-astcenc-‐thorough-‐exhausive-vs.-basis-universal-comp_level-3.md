@@ -21,7 +21,7 @@ original image:
 ![image](https://github.com/user-attachments/assets/42814a74-b0a2-4d07-aced-0ac20ab3869b)
 
 ---
-ARM astcenc exhausive:  
+ARM astcenc exhaustive:  
 ![image](https://github.com/user-attachments/assets/67d7b599-81a0-46af-a282-46d4c578591f)
 
 basisu comp_level=0 (fastest):  
