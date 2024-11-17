@@ -30,3 +30,14 @@ basisu:
 original image:  
 ![image](https://github.com/user-attachments/assets/0601c6a6-9029-489c-893e-1f12d00dc5bc)
 
+---
+
+ARM astcenc exhausive:  
+![image](https://github.com/user-attachments/assets/f2d3e2f4-1f1b-4d79-b2b2-64d02a17818f)
+
+basisu:  
+![image](https://github.com/user-attachments/assets/43f42191-6cb7-4217-abf9-bc0f806082ef)
+
+original image:  
+![image](https://github.com/user-attachments/assets/2b026aa9-9f5d-472e-bc1f-1fb900fd83d3)
+
