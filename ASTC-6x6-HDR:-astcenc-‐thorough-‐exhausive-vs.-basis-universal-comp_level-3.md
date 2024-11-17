@@ -43,3 +43,14 @@ basisu comp_level=0 (fastest):
 original image:  
 ![image](https://github.com/user-attachments/assets/2b026aa9-9f5d-472e-bc1f-1fb900fd83d3)
 
+---
+
+ARM astcenc exhaustive:  
+![image](https://github.com/user-attachments/assets/f809e9a3-a322-496b-ab50-a21911207c7d)
+
+basisu:  
+![image](https://github.com/user-attachments/assets/d97bc96b-e774-4180-8c5f-dc749b5e8932)
+
+original image:  
+![image](https://github.com/user-attachments/assets/465e9199-278c-4d9c-833b-695f79f687bf)
+
