@@ -24,7 +24,7 @@ original image:
 ARM astcenc exhausive:  
 ![image](https://github.com/user-attachments/assets/67d7b599-81a0-46af-a282-46d4c578591f)
 
-basisu:  
+basisu comp_level=0 (fastest):  
 ![image](https://github.com/user-attachments/assets/558f17e7-1fb1-43e4-9a4f-0f365cc980ee)
 
 original image:  
@@ -35,7 +35,7 @@ original image:
 ARM astcenc exhausive:  
 ![image](https://github.com/user-attachments/assets/f2d3e2f4-1f1b-4d79-b2b2-64d02a17818f)
 
-basisu:  
+basisu comp_level=0 (fastest):  
 ![image](https://github.com/user-attachments/assets/43f42191-6cb7-4217-abf9-bc0f806082ef)
 
 original image:  
