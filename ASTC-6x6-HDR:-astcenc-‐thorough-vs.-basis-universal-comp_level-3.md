@@ -17,6 +17,5 @@ ARM astcenc exhaustive:
 basisu:  
 ![image](https://github.com/user-attachments/assets/e90698fe-e621-42ec-adba-2caacaf00dfb)
 
-original image: 
+original image:  
 ![image](https://github.com/user-attachments/assets/42814a74-b0a2-4d07-aced-0ac20ab3869b)
-
