@@ -46,13 +46,3 @@ original image:
 ![image](https://github.com/user-attachments/assets/465e9199-278c-4d9c-833b-695f79f687bf)
 
 --- 
-
-ARM astcenc:  
-![image](https://github.com/user-attachments/assets/5575a76c-6a30-4c46-b2d0-5de584993b3a)
-
-basisu:  
-![image](https://github.com/user-attachments/assets/bb098146-31db-4537-a470-81445998c7fc)
-
-original image:  
-![image](https://github.com/user-attachments/assets/f10d2dce-87e4-4ede-9eb1-b8c6cc734a05)
-
