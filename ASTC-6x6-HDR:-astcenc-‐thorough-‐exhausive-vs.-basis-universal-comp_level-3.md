@@ -1,4 +1,4 @@
-Each LDR sRGB test image was converted to linear light RGB (a sRGB->linear conversion), scaled to 100 nits (typical SDR monitor brightness is 80-100 nits), saved as .EXR and then compressed with the two compressors (latest ARM astcenc command line vs. basisu ASTC HDR 6x6). Each compressor's ASTC output was then unpacked to half float and then converted back to SDR sRGB (by dividing by 100 nits and applying the linear to sRGB transfer function), then saved to .PNG for easy viewing on the web.
+Each LDR sRGB test image was converted to linear light RGB (a sRGB->linear conversion), scaled to a luminance of 100 [nits](https://en.wikipedia.org/wiki/Candela_per_square_metre) (typical SDR monitor brightness is 80-100 nits), saved as .EXR and then compressed with the two compressors (latest ARM astcenc command line vs. basisu ASTC HDR 6x6). Each compressor's ASTC output was then unpacked to half float and then converted back to SDR sRGB (by dividing by 100 nits and applying the linear to sRGB transfer function), then saved to .PNG for easy viewing on the web.
 
 ARM's ASTC 6x6 HDR encoder is surprisingly weak.
 
