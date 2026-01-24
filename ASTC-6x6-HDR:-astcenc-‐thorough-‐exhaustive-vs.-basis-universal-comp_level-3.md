@@ -23,7 +23,7 @@ original image:
 
 ---
 
-ARM astcenc exhausive:  
+ARM astcenc exhaustive:  
 ![image](https://github.com/user-attachments/assets/f2d3e2f4-1f1b-4d79-b2b2-64d02a17818f)
 
 basisu comp_level=0 (fastest):  
