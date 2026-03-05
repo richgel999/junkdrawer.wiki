@@ -11,7 +11,7 @@ astcenc-avx2.exe -ch upconverted_base.exr base.astc 6x6 -exhaustive
 astcenc-avx2.exe -dh base.astc base.exr
 ```
 
-Note these images are not outliers: it's easy to find many others that get severely corrupted when compressed using astcenc. The problem isn't the ASTC HDR format, which is excellent. There is a problem in the encoder.
+Note these images are not outliers: it's easy to find many others that get compressed very badly with astcenc in HDR mode. The problem isn't the ASTC HDR format, which is excellent. There is a problem in the encoder.
 
 ---
 
